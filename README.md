@@ -4,7 +4,7 @@ A modern and responsive personal portfolio website showcasing my web development
 
 ## Live Portfolio
 
-🌐 https://ujascode.vercel.app
+🌐 https://ujascode.in
 
 ## About
 
@@ -73,9 +73,9 @@ An interactive web-based game developed using frontend and backend web technolog
 
 ## Live Websites
 
-- UJASCODE — https://ujascode.vercel.app
-- Code4Web — https://code4web.vercel.app
-- UjasRPC — https://ujasrpc.vercel.app
+- UJASCODE — https://ujascode.in
+- Code4Web — https://code4web.ujascode.in
+- UjasRPC — https://ujasrpc.ujascode.in
 
 ## Run Locally
 
