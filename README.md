@@ -1,4 +1,4 @@
-# Ujas Shekhat — Portfolio
+# Ujas — Portfolio
 
 A modern and responsive personal portfolio website showcasing my web development skills, projects, live applications, and professional profile.
 
